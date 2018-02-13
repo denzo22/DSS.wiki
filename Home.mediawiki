@@ -1,0 +1,3 @@
+# Support Tools Wiki
+
+[Skeleton to proof concept](autohotkey.com) | Launcher with basic GUI written in AutoHotKey script | Process as Stand Alone
